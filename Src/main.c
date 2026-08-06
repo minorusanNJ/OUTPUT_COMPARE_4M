@@ -8,7 +8,7 @@ int main(void)
 {
 	led_init();
 	clk_4m_init();
-	uart_init();
+	//uart_init();
 	tim2_output_compare();
 
 	while(1)
